@@ -83,10 +83,10 @@
       outline: none;
       resize: none;
       line-height: 2.2;
-      /* 3 underlines = 3 rows */
+
       height: calc(2.2em * 3);
+      
       transition: border-color 0.2s;
-      /* simulate 3 lines */
       background-image:
         linear-gradient(transparent, transparent calc(2.2em - 1px), #f5e47a calc(2.2em - 1px), #f5e47a calc(2.2em)),
         linear-gradient(transparent, transparent calc(4.4em - 1px), #f5e47a calc(4.4em - 1px), #f5e47a calc(4.4em));
@@ -127,7 +127,6 @@
       transform: translateY(0);
     }
 
-    /* Success message */
     #success-msg {
       display: none;
       text-align: center;
@@ -176,21 +175,8 @@
   </div>
 
   <script>
-    // Optional: AJAX submit (ถ้าต้องการไม่ reload หน้า)
-    // ถ้าใช้ PHP ปกติ ไม่ต้องมี JS ส่วนนี้
     const form = document.getElementById('evalForm');
     form.addEventListener('submit', function(e) {
-      // ถ้าต้องการ AJAX ให้ uncomment ด้านล่าง:
-      /*
-      e.preventDefault();
-      const data = new FormData(form);
-      fetch('submit.php', { method: 'POST', body: data })
-        .then(r => r.text())
-        .then(msg => {
-          document.getElementById('success-msg').style.display = 'block';
-          form.reset();
-        });
-      */
     });
   </script>
 </body>
